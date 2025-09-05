@@ -5,7 +5,6 @@ import type { DecisionOption, GameMetrics } from '../types/game'
 interface DecisionResultProps {
   selectedOption: DecisionOption
   impact: GameMetrics
-  newMetrics: GameMetrics
   onContinue: () => void
   currentStep: number
   totalSteps: number
@@ -14,7 +13,6 @@ interface DecisionResultProps {
 const DecisionResult: React.FC<DecisionResultProps> = ({
   selectedOption,
   impact,
-  newMetrics,
   onContinue,
   currentStep,
   totalSteps

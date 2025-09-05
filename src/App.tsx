@@ -114,7 +114,6 @@ const App: React.FC = () => {
                 <DecisionResult
                   selectedOption={gameState.lastSelectedOption!}
                   impact={gameState.lastDecisionImpact!}
-                  newMetrics={gameState.metrics}
                   onContinue={continueToNext}
                   currentStep={gameState.currentDecisionPoint + 1}
                   totalSteps={gameData.decisionPoints.length}
